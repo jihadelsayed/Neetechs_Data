@@ -55,7 +55,7 @@
               "src/manifest.webmanifest"
             ],
             "styles": [
-              "./node_modules/@neetechs/ui/src/index.css",
+              "./node_modules/@neetechs/ui/dist/neetechs-ui.css",
               "src/styles.scss"
             ],
             "scripts": [],
@@ -200,7 +200,7 @@
               "src/manifest.webmanifest"
             ],
             "styles": [
-              "./node_modules/@neetechs/ui/src/index.css",
+              "./node_modules/@neetechs/ui/dist/neetechs-ui.css",
               "src/styles.scss"
             ],
             "scripts": []
