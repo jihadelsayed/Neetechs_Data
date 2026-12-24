@@ -60,3 +60,9 @@
     display: inline-flex;
   }
 }
+
+/* The brand gives way first when the header is narrow. */
+@media (max-width: 30rem) {
+  .nt-data-header__inner { gap: var(--nt-space-2); }
+  .nt-data-header__logo { display: none; }
+}
